@@ -1,0 +1,11 @@
+# Never commit real sample/dataset files — only the synthetic example ships here
+sample_15_cards.*
+sample_eval_schema.json
+sample_graduated_rubric.md
+Data_Dictionary.csv
+
+*.env
+
+__pycache__/
+*.pyc
+.DS_Store

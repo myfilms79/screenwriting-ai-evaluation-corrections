@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or its tools, please cite it as below."
+title: "Professional Screenwriting AI Evaluation & Correction Dataset"
+authors:
+  - name: "Meta-Flywheel Ventures"
+type: dataset
+year: 2026
+url: "https://github.com/myfilms79/screenwriting-ai-evaluation-corrections"
+repository-code: "https://github.com/myfilms79/screenwriting-ai-evaluation-corrections"
+abstract: >-
+  Evaluation and correction dataset for creative-writing AI: 175
+  practitioner-reviewed contribution cards and 155 graduated rubric
+  dimensions from a 20-year screenwriting practitioner's real development
+  work. De-identified, rights-cleared, and GEPA-validated (evaluator
+  corrected from 70% to 100% accuracy across two original-screenplay live
+  tests; 0 overrides on the 18-score package benchmark).
+references:
+  - type: data
+    title: "Free gated sample on Hugging Face"
+    url: "https://huggingface.co/datasets/MyfilmsAI/screenwriting-ai-evaluation-corrections-sample"
